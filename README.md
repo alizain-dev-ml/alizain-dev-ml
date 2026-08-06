@@ -12,7 +12,7 @@ Passionate about building software, learning new technologies, and exploring Art
 
 ## 🚀 About Me
 
-🎓 Incoming **B.Tech CSE (AI & ML)** Student
+🎓  **B.Tech CSE (AI & ML)** Student
 
 💻 Currently learning **Java** and strengthening my programming fundamentals.
 
